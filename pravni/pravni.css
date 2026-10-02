@@ -1,0 +1,259 @@
+:root {
+  --blue: #1478ff;
+  --blue-dark: #0c5fd1;
+  --blue-light: #eaf3ff;
+  --ink: #050505;
+  --text: #344054;
+  --muted: #667085;
+  --white: #ffffff;
+  --alt: #f7f8fa;
+  --line: #e6eaf0;
+  --max-width: 860px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.72;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--blue);
+}
+
+a:hover {
+  color: var(--blue-dark);
+}
+
+:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+.legal-header {
+  border-bottom: 1px solid var(--line);
+  background: rgba(255,255,255,.96);
+}
+
+.legal-header-inner {
+  width: min(1160px, calc(100% - 40px));
+  min-height: 80px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.legal-logo {
+  width: 225px;
+}
+
+.back-link {
+  color: var(--ink);
+  font-size: .94rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--blue);
+}
+
+.legal-hero {
+  padding: 68px 0 42px;
+  background: var(--alt);
+  border-bottom: 1px solid var(--line);
+}
+
+.legal-wrap {
+  width: min(var(--max-width), calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.legal-label {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--blue);
+  font-size: .8rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.legal-hero h1 {
+  max-width: 760px;
+  margin: 0 0 16px;
+  font-size: clamp(2.2rem, 6vw, 3.7rem);
+  line-height: 1.08;
+  letter-spacing: -.04em;
+}
+
+.legal-hero p {
+  max-width: 720px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.06rem;
+}
+
+.updated {
+  display: block;
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: .86rem;
+}
+
+.legal-content {
+  padding: 62px 0 92px;
+}
+
+.legal-content section {
+  margin-bottom: 48px;
+}
+
+.legal-content h2 {
+  margin: 0 0 15px;
+  font-size: clamp(1.4rem, 3vw, 1.85rem);
+  line-height: 1.25;
+  letter-spacing: -.025em;
+}
+
+.legal-content h3 {
+  margin: 26px 0 9px;
+  font-size: 1.08rem;
+}
+
+.legal-content p {
+  margin: 0 0 15px;
+  color: var(--text);
+}
+
+.legal-content ul {
+  margin: 12px 0 18px;
+  padding-left: 24px;
+  color: var(--text);
+}
+
+.legal-content li {
+  margin-bottom: 8px;
+}
+
+.legal-content strong {
+  color: var(--ink);
+}
+
+.provider-details {
+  margin: 24px 0 0;
+  padding: 24px 26px;
+  background: var(--alt);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.provider-details p {
+  margin: 0 0 8px;
+}
+
+.provider-details p:last-child {
+  margin-bottom: 0;
+}
+
+.notice {
+  margin: 28px 0;
+  padding: 21px 23px;
+  background: var(--blue-light);
+  border-left: 4px solid var(--blue);
+  border-radius: 0 14px 14px 0;
+}
+
+.notice p:last-child {
+  margin-bottom: 0;
+}
+
+.warning {
+  margin: 28px 0;
+  padding: 21px 23px;
+  background: #fff7ed;
+  border-left: 4px solid #f79009;
+  border-radius: 0 14px 14px 0;
+}
+
+.warning p:last-child {
+  margin-bottom: 0;
+}
+
+.legal-footer {
+  padding: 40px 0;
+  background: #050505;
+  color: #98a2b3;
+  font-size: .87rem;
+}
+
+.legal-footer-inner {
+  width: min(1160px, calc(100% - 40px));
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.legal-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.legal-footer a {
+  color: #d0d5dd;
+  text-decoration: none;
+}
+
+.legal-footer a:hover {
+  color: #fff;
+}
+
+@media (max-width: 650px) {
+  .legal-header-inner {
+    min-height: 70px;
+  }
+
+  .legal-logo {
+    width: 175px;
+  }
+
+  .back-link {
+    font-size: .82rem;
+  }
+
+  .legal-hero {
+    padding-top: 48px;
+  }
+
+  .legal-footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

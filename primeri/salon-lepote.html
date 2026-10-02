@@ -1,0 +1,1582 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#733B5D">
+<title>Studio Lena — Salon lepote u Novom Sadu | Šišanje, farbanje, manikir i tretmani lica</title>
+<meta name="description" content="Studio Lena je boutique salon lepote u Novom Sadu. Šišanje i stilizovanje, farbanje i nega kose, manikir, pedikir, profesionalno šminkanje i tretmani lica — uz individualan pristup, profesionalne proizvode i prijatan ambijent. Zakažite svoj termin.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sr_RS">
+<meta property="og:title" content="Studio Lena — Salon lepote u Novom Sadu">
+<meta property="og:description" content="Profesionalni tretmani, pažljivo odabrani proizvodi i prostor u kome možete da se opustite.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Studio Lena",
+  "description": "Boutique salon lepote u Novom Sadu — frizura, farbanje, manikir, pedikir, šminkanje i tretmani lica.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Bulevar primer 45",
+    "addressLocality": "Novi Sad",
+    "addressCountry": "RS"
+  },
+  "telephone": "+381602345678",
+  "email": "studio@example.com",
+  "openingHours": ["Mo-Fr 09:00-20:00", "Sa 09:00-16:00"]
+}
+</script>
+<style>
+/* ============================================================
+   STUDIO LENA — salon lepote, Novi Sad
+   ============================================================ */
+
+/* ---------- Tokens ---------- */
+:root{
+  --burgundy:#733B5D;
+  --burgundy-700:#5E2F4B;
+  --burgundy-900:#3F2033;
+  --rose:#C996AE;
+  --rose-soft:#EADAE2;
+  --cream:#FAF6F3;
+  --white:#FFFFFF;
+  --ink:#251C22;
+  --ink-soft:#5C4C56;
+  --line:rgba(37,28,34,.12);
+  --line-light:rgba(250,246,243,.16);
+
+  --serif:"Cormorant Garamond","Iowan Old Style",Georgia,"Times New Roman",serif;
+  --sans:"Jost","Helvetica Neue",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --r-lg:22px;
+  --r-md:16px;
+  --r-sm:12px;
+  --shadow-1:0 1px 2px rgba(37,28,34,.04), 0 12px 30px -22px rgba(37,28,34,.4);
+  --shadow-2:0 40px 80px -50px rgba(37,28,34,.6);
+  --maxw:1180px;
+}
+
+/* ---------- Reset / base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{
+  -webkit-text-size-adjust:100%;
+  scroll-behavior:smooth;
+  scroll-padding-top:92px;
+}
+body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-weight:400;
+  font-size:17px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.005em}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit}
+::selection{background:var(--burgundy);color:#fff}
+
+:focus-visible{outline:2px solid var(--burgundy);outline-offset:3px;border-radius:4px}
+.hero :focus-visible,.experience :focus-visible,.site-footer :focus-visible{outline-color:var(--rose)}
+
+.visually-hidden{
+  position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0 0 0 0);white-space:nowrap;border:0;
+}
+
+.container{width:min(100% - 40px, var(--maxw));margin-inline:auto}
+@media (max-width:520px){.container{width:min(100% - 32px, var(--maxw))}}
+
+/* ---------- Shared type ---------- */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:14px;
+  margin:0 0 20px;
+  font-size:.72rem;font-weight:500;letter-spacing:.26em;text-transform:uppercase;
+  color:var(--burgundy);
+}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor;opacity:.55;flex:none}
+.eyebrow--light{color:#F0DCE7}
+.eyebrow--center{justify-content:center}
+
+.section-title{
+  font-size:clamp(2rem,4.4vw,3.35rem);
+  line-height:1.1;
+  margin:0 0 22px;
+}
+.section-lead{
+  max-width:58ch;
+  color:var(--ink-soft);
+  font-size:1.02rem;
+  font-weight:300;
+}
+.section{padding:clamp(76px,9vw,132px) 0}
+.section--cream{background:var(--cream)}
+.section--white{background:var(--white)}
+.section-head{max-width:660px;margin-bottom:clamp(40px,5vw,66px)}
+.section-head--center{max-width:700px;margin-inline:auto;text-align:center}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.7em;
+  padding:16px 32px;
+  border-radius:999px;
+  border:1px solid transparent;
+  font-family:var(--sans);font-size:.78rem;font-weight:500;
+  letter-spacing:.15em;text-transform:uppercase;
+  text-decoration:none;white-space:nowrap;cursor:pointer;
+  transition:background-color .35s var(--ease),color .35s var(--ease),
+             border-color .35s var(--ease),transform .35s var(--ease),box-shadow .35s var(--ease);
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn svg{width:17px;height:17px;flex:none}
+
+.btn--burgundy{background:var(--burgundy);color:#fff;box-shadow:0 18px 30px -22px rgba(115,59,93,.9)}
+.btn--burgundy:hover{background:var(--burgundy-700);box-shadow:0 24px 38px -22px rgba(115,59,93,.95)}
+
+.btn--cream{background:var(--cream);color:var(--ink)}
+.btn--cream:hover{background:#fff}
+
+.btn--ghost-light{border-color:rgba(255,255,255,.6);color:#fff}
+.btn--ghost-light:hover{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.9)}
+
+.btn--ghost-dark{border-color:rgba(37,28,34,.25);color:var(--ink)}
+.btn--ghost-dark:hover{border-color:var(--burgundy);color:var(--burgundy)}
+
+.btn--sm{padding:13px 26px;font-size:.72rem}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+.site-header{
+  position:fixed;top:0;left:0;right:0;z-index:120;
+  padding:22px 0;
+  --hdr-fg:rgba(255,255,255,.86);
+  --hdr-fg-strong:#fff;
+  --brand-accent:#EBCBDB;
+  color:var(--hdr-fg);
+  transition:padding .45s var(--ease),background-color .45s var(--ease),
+             box-shadow .45s var(--ease),color .45s var(--ease),backdrop-filter .45s var(--ease);
+}
+.site-header.is-scrolled,
+.site-header.is-nav-open{
+  --hdr-fg:rgba(37,28,34,.72);
+  --hdr-fg-strong:var(--ink);
+  --brand-accent:var(--burgundy);
+  padding:12px 0;
+  background:rgba(250,246,243,.94);
+  -webkit-backdrop-filter:blur(16px) saturate(1.2);
+  backdrop-filter:blur(16px) saturate(1.2);
+  box-shadow:0 1px 0 rgba(37,28,34,.06), 0 18px 40px -34px rgba(37,28,34,.6);
+}
+
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:28px}
+
+.brand{
+  display:inline-flex;align-items:center;gap:12px;
+  text-decoration:none;color:var(--hdr-fg-strong);
+  flex:none;
+}
+.brand__mark{
+  width:38px;height:38px;flex:none;
+  display:grid;place-items:center;
+  border:1px solid currentColor;border-radius:50%;
+  font-family:var(--serif);font-size:1rem;letter-spacing:.02em;
+  opacity:.9;
+}
+.brand__name{
+  font-family:var(--serif);font-size:1.62rem;line-height:1;letter-spacing:.01em;
+}
+.brand__name em{font-style:italic;color:var(--brand-accent);transition:color .45s var(--ease)}
+
+/* Desktop nav */
+.nav{display:flex;align-items:center;gap:38px}
+.nav__list{display:flex;align-items:center;gap:32px;list-style:none;margin:0;padding:0}
+.nav__link{
+  position:relative;display:inline-block;padding:6px 0;
+  font-size:.75rem;font-weight:400;letter-spacing:.17em;text-transform:uppercase;
+  color:var(--hdr-fg);text-decoration:none;
+  transition:color .3s var(--ease);
+}
+.nav__link::after{
+  content:"";position:absolute;left:0;bottom:0;width:0;height:1px;
+  background:currentColor;transition:width .4s var(--ease);
+}
+.nav__link:hover{color:var(--hdr-fg-strong)}
+.nav__link:hover::after{width:100%}
+
+.nav__cta{
+  padding:13px 26px;border-radius:999px;border:1px solid transparent;
+  font-size:.72rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;
+  text-decoration:none;white-space:nowrap;
+  background:var(--cream);color:var(--ink);
+  transition:background-color .4s var(--ease),color .4s var(--ease),
+             transform .35s var(--ease),box-shadow .35s var(--ease);
+}
+.nav__cta:hover{transform:translateY(-2px);background:#fff;box-shadow:0 16px 26px -20px rgba(0,0,0,.7)}
+.site-header.is-scrolled .nav__cta,
+.site-header.is-nav-open .nav__cta{background:var(--burgundy);color:#fff}
+.site-header.is-scrolled .nav__cta:hover,
+.site-header.is-nav-open .nav__cta:hover{background:var(--burgundy-700)}
+
+/* Hamburger */
+.nav-toggle{
+  display:none;
+  width:46px;height:46px;margin-right:-11px;
+  background:none;border:0;padding:0;cursor:pointer;
+  position:relative;flex:none;border-radius:50%;
+}
+.nav-toggle span{
+  position:absolute;left:12px;width:22px;height:1.5px;border-radius:2px;
+  background:var(--hdr-fg-strong);
+  transition:transform .4s var(--ease),opacity .3s var(--ease),background-color .4s var(--ease);
+}
+.nav-toggle span:nth-child(1){top:19px}
+.nav-toggle span:nth-child(2){top:24px}
+.nav-toggle span:nth-child(3){top:29px}
+.nav-toggle.is-active span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.nav-toggle.is-active span:nth-child(2){opacity:0}
+.nav-toggle.is-active span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+.nav-backdrop{
+  position:fixed;inset:0;z-index:110;
+  background:rgba(30,18,26,.5);
+  opacity:0;visibility:hidden;
+  transition:opacity .45s var(--ease),visibility .45s var(--ease);
+}
+.nav-backdrop.is-open{opacity:1;visibility:visible}
+
+/* ============================================================
+   HERO — layered parallax
+   ============================================================ */
+.hero{
+  position:relative;
+  min-height:100vh;
+  min-height:100svh;
+  display:flex;align-items:center;
+  overflow:hidden;
+  padding:clamp(120px,16vh,190px) 0 clamp(96px,14vh,150px);
+  background:var(--burgundy-900);
+  color:#fff;
+  isolation:isolate;
+}
+.hero__media{
+  position:absolute;inset:0;z-index:-2;overflow:hidden;
+  background:linear-gradient(160deg,#3F2033 0%,#733B5D 55%,#5E2F4B 100%);
+}
+.hero__img{
+  position:absolute;left:0;right:0;top:-30%;height:160%;
+  background-image:url("./slike/slika7.jpg");
+  background-size:cover;
+  background-position:center center;
+  background-repeat:no-repeat;
+  transform:translate3d(0,0,0);
+  will-change:transform,opacity;
+}
+.hero__scrim{
+  position:absolute;inset:0;
+  background:
+    linear-gradient(180deg,rgba(28,14,23,.82) 0%,rgba(34,18,28,.56) 30%,rgba(34,18,28,.6) 62%,rgba(28,14,23,.8) 100%),
+    radial-gradient(120% 90% at 22% 45%,rgba(115,59,93,.3) 0%,rgba(115,59,93,0) 62%);
+}
+/* mekani prelaz u krem pozadinu na dnu hero sekcije */
+.hero__fade{
+  position:absolute;left:0;right:0;bottom:0;z-index:-1;
+  height:clamp(110px,20vh,210px);
+  background:linear-gradient(to bottom,rgba(250,246,243,0) 0%,rgba(250,246,243,.82) 72%,var(--cream) 100%);
+  pointer-events:none;
+}
+
+.hero__inner{
+  position:relative;z-index:2;
+  max-width:790px;
+  will-change:transform,opacity;
+}
+.hero__eyebrow{
+  display:inline-flex;align-items:center;gap:14px;
+  margin:0 0 26px;
+  font-size:.7rem;font-weight:500;letter-spacing:.3em;text-transform:uppercase;
+  color:#F2DDE8;
+}
+.hero__eyebrow::before{content:"";width:44px;height:1px;background:currentColor;opacity:.6}
+.hero__title{
+  font-size:clamp(2.55rem,6.6vw,5.1rem);
+  line-height:1.04;
+  letter-spacing:-.015em;
+  margin:0 0 26px;
+  text-wrap:balance;
+  text-shadow:0 2px 30px rgba(20,10,16,.4);
+}
+.hero__lead{
+  max-width:52ch;
+  font-size:clamp(1rem,1.35vw,1.14rem);
+  font-weight:300;
+  line-height:1.75;
+  color:rgba(255,255,255,.9);
+}
+.hero__actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+.hero__trust{
+  display:flex;flex-wrap:wrap;gap:12px 24px;
+  list-style:none;margin:52px 0 0;padding:0;
+  font-size:.84rem;font-weight:300;letter-spacing:.07em;
+  color:rgba(255,255,255,.85);
+}
+.hero__trust li{display:flex;align-items:center;gap:12px}
+.hero__trust li + li::before{
+  content:"";width:4px;height:4px;border-radius:50%;
+  background:var(--rose);flex:none;
+}
+
+/* ============================================================
+   SERVICES
+   ============================================================ */
+.services{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  list-style:none;margin:0;padding:0;
+}
+.service{
+  position:relative;
+  display:flex;flex-direction:column;
+  padding:36px 32px 34px;
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  background:rgba(255,255,255,.6);
+  transition:transform .5s var(--ease),border-color .5s var(--ease),
+             background-color .5s var(--ease),box-shadow .5s var(--ease);
+}
+.service:hover{
+  transform:translateY(-4px);
+  border-color:rgba(115,59,93,.28);
+  background:#fff;
+  box-shadow:0 30px 50px -40px rgba(37,28,34,.55);
+}
+.service__icon{
+  width:44px;height:44px;
+  color:var(--burgundy);
+  margin-bottom:26px;
+  transition:transform .5s var(--ease);
+}
+.service:hover .service__icon{transform:translateY(-2px)}
+.service__icon svg{width:100%;height:100%;display:block}
+.service__rule{
+  height:1px;width:34px;background:var(--rose);opacity:.75;
+  margin-bottom:22px;transition:width .5s var(--ease);
+}
+.service:hover .service__rule{width:58px}
+.service__name{
+  font-size:1.42rem;line-height:1.25;margin-bottom:10px;
+  color:var(--ink);
+}
+.service__desc{
+  font-size:.92rem;font-weight:300;color:var(--ink-soft);
+  margin-bottom:22px;
+}
+.service__price{
+  margin-top:auto;
+  font-size:.74rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--burgundy);
+}
+.services__note{
+  margin-top:34px;
+  font-size:.82rem;font-weight:300;color:var(--ink-soft);opacity:.9;
+}
+
+/* ============================================================
+   ABOUT
+   ============================================================ */
+.about{
+  display:grid;
+  grid-template-columns:1.02fr 1fr;
+  gap:clamp(40px,6vw,86px);
+  align-items:center;
+}
+.about__figure{position:relative;margin:0}
+.about__frame{
+  position:absolute;top:18px;right:-18px;bottom:-18px;left:18px;
+  border:1px solid rgba(115,59,93,.3);border-radius:var(--r-lg);
+  pointer-events:none;
+}
+.about__media{
+  position:relative;
+  aspect-ratio:4/5;
+  border-radius:var(--r-lg);
+  overflow:hidden;
+  background:linear-gradient(150deg,#5E2F4B 0%,#733B5D 45%,#C996AE 130%);
+  box-shadow:var(--shadow-2);
+}
+.about__media img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform 1.2s var(--ease),opacity .5s var(--ease);
+}
+.about__figure:hover .about__media img{transform:scale(1.04)}
+
+.highlights{
+  list-style:none;margin:34px 0 0;padding:0;
+  display:grid;gap:16px;
+}
+.highlights li{
+  display:flex;align-items:center;gap:14px;
+  font-size:.98rem;font-weight:400;
+}
+.highlights svg{width:19px;height:19px;flex:none;color:var(--burgundy)}
+
+/* ============================================================
+   EXPERIENCE (parallax band)
+   ============================================================ */
+.experience{
+  position:relative;
+  display:flex;align-items:center;
+  overflow:hidden;
+  isolation:isolate;
+  min-height:88vh;
+  padding:clamp(84px,11vw,150px) 0;
+  background:var(--burgundy-900);
+  color:var(--ink);
+}
+.experience__media{
+  position:absolute;inset:0;z-index:-1;overflow:hidden;
+  background:linear-gradient(160deg,#3F2033,#5E2F4B);
+}
+.experience__bg{
+  position:absolute;left:0;right:0;top:-20%;height:140%;
+  background-image:url("./slike/slika4.jpg");
+  background-size:cover;background-position:center;
+  background-repeat:no-repeat;
+  transform:translate3d(0,0,0);
+  will-change:transform;
+}
+.experience__media::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(28,14,23,.56) 0%,rgba(40,20,33,.62) 55%,rgba(28,14,23,.66) 100%);
+}
+.experience .container{position:relative;z-index:2}
+
+.panel{
+  max-width:660px;
+  padding:clamp(32px,4.6vw,58px);
+  border-radius:var(--r-lg);
+  background:rgba(250,246,243,.94);
+  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);
+  box-shadow:0 50px 90px -60px rgba(0,0,0,.95);
+  border-top:2px solid rgba(115,59,93,.35);
+}
+.panel .section-title{margin-bottom:16px}
+.panel__lead{color:var(--ink-soft);font-weight:300;max-width:48ch}
+
+.steps{list-style:none;counter-reset:step;margin:38px 0 0;padding:0}
+.steps li{
+  display:flex;gap:20px;
+  padding:22px 0;
+  border-top:1px solid var(--line);
+}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps__num{
+  font-family:var(--serif);font-size:1.35rem;line-height:1.2;
+  color:var(--burgundy);opacity:.85;flex:none;min-width:2.1ch;
+}
+.steps h3{font-size:1.22rem;margin-bottom:2px}
+.steps p{font-size:.93rem;font-weight:300;color:var(--ink-soft)}
+
+/* ============================================================
+   GALLERY
+   ============================================================ */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+  align-items:start;
+}
+.gallery__col{display:flex;flex-direction:column;gap:18px}
+.gallery__col:nth-child(2){margin-top:56px}
+
+.tile{
+  position:relative;display:block;width:100%;
+  padding:0;border:0;border-radius:var(--r-md);
+  overflow:hidden;cursor:zoom-in;line-height:0;
+  background:linear-gradient(140deg,#5E2F4B,#733B5D 55%,#C996AE);
+  box-shadow:var(--shadow-1);
+}
+.tile--tall{aspect-ratio:3/4}
+.tile--wide{aspect-ratio:4/3}
+.tile--square{aspect-ratio:1/1}
+.tile img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .9s var(--ease),opacity .45s var(--ease);
+}
+.tile::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(37,20,30,0) 55%,rgba(37,20,30,.35) 100%);
+  opacity:0;transition:opacity .5s var(--ease);
+}
+.tile:hover img,.tile:focus-visible img{transform:scale(1.065)}
+.tile:hover::after,.tile:focus-visible::after{opacity:1}
+
+/* ---------- Lightbox ---------- */
+.lightbox{
+  position:fixed;inset:0;z-index:200;
+  display:flex;align-items:center;justify-content:center;
+  padding:clamp(16px,4vw,56px);
+  background:rgba(22,13,19,.95);
+  animation:lbIn .32s var(--ease) both;
+}
+.lightbox[hidden]{display:none}
+@keyframes lbIn{from{opacity:0}to{opacity:1}}
+.lightbox__img{
+  max-width:min(1080px,92vw);
+  max-height:82vh;width:auto;height:auto;
+  border-radius:10px;
+  box-shadow:0 60px 100px -50px rgba(0,0,0,.9);
+  animation:lbImg .42s var(--ease) both;
+}
+@keyframes lbImg{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+.lightbox__close,
+.lightbox__nav{
+  position:absolute;
+  display:grid;place-items:center;
+  background:rgba(250,246,243,.1);
+  border:1px solid rgba(250,246,243,.3);
+  color:#fff;cursor:pointer;border-radius:50%;
+  transition:background-color .3s var(--ease),border-color .3s var(--ease);
+}
+.lightbox__close:hover,
+.lightbox__nav:hover{background:rgba(250,246,243,.22);border-color:rgba(250,246,243,.65)}
+.lightbox__close{top:clamp(12px,3vw,26px);right:clamp(12px,3vw,26px);width:50px;height:50px;font-size:1.5rem;line-height:1}
+.lightbox__nav{top:50%;transform:translateY(-50%);width:52px;height:52px;font-size:1.6rem;line-height:1}
+.lightbox__nav--prev{left:clamp(8px,2vw,22px)}
+.lightbox__nav--next{right:clamp(8px,2vw,22px)}
+.lightbox__close:focus-visible,.lightbox__nav:focus-visible{outline-color:var(--cream)}
+
+/* ============================================================
+   TESTIMONIALS
+   ============================================================ */
+.quotes{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
+  list-style:none;margin:0;padding:0;
+}
+.quote{
+  display:flex;flex-direction:column;
+  padding:38px 34px;
+  background:var(--cream);
+  border:1px solid rgba(37,28,34,.08);
+  border-radius:var(--r-lg);
+  transition:transform .5s var(--ease),box-shadow .5s var(--ease);
+}
+.quote:hover{transform:translateY(-4px);box-shadow:0 34px 60px -48px rgba(37,28,34,.6)}
+.quote__mark{
+  font-family:var(--serif);font-size:3.4rem;line-height:.6;
+  color:var(--rose);margin-bottom:18px;
+}
+.quote p{
+  font-family:var(--serif);font-size:1.32rem;line-height:1.45;
+  color:var(--ink);
+}
+.quote__stars{
+  margin-top:22px;color:var(--burgundy);letter-spacing:.28em;font-size:.86rem;
+}
+.quote__author{
+  margin-top:14px;padding-top:18px;
+  border-top:1px solid var(--line);
+  font-size:.75rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-soft);
+}
+.demo-note{
+  display:flex;align-items:flex-start;gap:12px;
+  margin:38px auto 0;max-width:760px;
+  padding:16px 20px;
+  border:1px dashed rgba(115,59,93,.4);
+  border-radius:var(--r-sm);
+  background:rgba(201,150,174,.1);
+  font-size:.85rem;font-weight:300;color:var(--ink-soft);
+}
+.demo-note svg{width:18px;height:18px;flex:none;color:var(--burgundy);margin-top:3px}
+
+/* ============================================================
+   CONTACT
+   ============================================================ */
+.contact{
+  display:grid;
+  grid-template-columns:1.25fr .85fr;
+  gap:clamp(38px,5vw,72px);
+  align-items:start;
+}
+.contact__details{
+  list-style:none;margin:38px 0 0;padding:0;
+  display:grid;gap:22px;
+  border-top:1px solid var(--line);
+  padding-top:34px;
+}
+.contact__details li{display:grid;gap:4px}
+.contact__label{
+  font-size:.7rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--burgundy);
+}
+.contact__value{font-size:1.02rem;font-weight:300;line-height:1.6}
+.contact__value a{
+  text-decoration:none;
+  border-bottom:1px solid rgba(115,59,93,.3);
+  transition:border-color .3s var(--ease),color .3s var(--ease);
+}
+.contact__value a:hover{color:var(--burgundy);border-color:var(--burgundy)}
+
+.contact__actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:42px}
+
+.hours{
+  padding:clamp(28px,3.4vw,40px);
+  border-radius:var(--r-lg);
+  background:var(--white);
+  border:1px solid var(--line);
+  box-shadow:var(--shadow-1);
+}
+.hours h3{font-size:1.5rem;margin-bottom:6px}
+.hours__sub{font-size:.86rem;font-weight:300;color:var(--ink-soft);margin-bottom:22px}
+.hours__table{width:100%;border-collapse:collapse}
+.hours__table th,
+.hours__table td{
+  text-align:left;padding:15px 0;
+  border-top:1px solid var(--line);
+  font-weight:400;font-size:.95rem;
+}
+.hours__table th{font-weight:500;color:var(--ink)}
+.hours__table td{text-align:right;color:var(--ink-soft);font-weight:300}
+.hours__table tr:first-child th,.hours__table tr:first-child td{border-top:0;padding-top:0}
+.hours__table .closed{color:var(--burgundy);font-weight:400}
+
+/* ============================================================
+   FINAL CTA
+   ============================================================ */
+.final-cta{
+  position:relative;
+  background:var(--burgundy);
+  color:#fff;
+  text-align:center;
+  padding:clamp(80px,10vw,140px) 0;
+  overflow:hidden;
+  isolation:isolate;
+}
+.final-cta::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(70% 120% at 50% 0%,rgba(201,150,174,.32) 0%,rgba(201,150,174,0) 62%),
+    radial-gradient(50% 90% at 12% 100%,rgba(63,32,51,.55) 0%,rgba(63,32,51,0) 70%);
+}
+.final-cta__inner{max-width:720px;margin-inline:auto}
+.final-cta h2{
+  font-size:clamp(2.25rem,5.2vw,4rem);
+  line-height:1.08;margin:0 0 20px;
+  text-wrap:balance;
+}
+.final-cta p{
+  font-weight:300;font-size:clamp(1rem,1.3vw,1.12rem);
+  color:rgba(255,255,255,.88);
+  margin-bottom:40px;
+}
+.final-cta .btn--cream{background:#fff;color:var(--burgundy)}
+.final-cta .btn--cream:hover{background:var(--cream)}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer{
+  background:var(--ink);
+  color:rgba(250,246,243,.76);
+  padding:clamp(56px,7vw,86px) 0 34px;
+  font-size:.94rem;
+}
+.footer__grid{
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr;
+  gap:clamp(34px,5vw,60px);
+}
+.footer__brand .brand{color:#fff;margin-bottom:20px}
+.footer__brand .brand__mark{border-color:rgba(250,246,243,.4)}
+.footer__brand .brand__name em{color:var(--rose)}
+.footer__tagline{font-weight:300;max-width:34ch;color:rgba(250,246,243,.68)}
+.footer__title{
+  font-family:var(--sans);
+  font-size:.7rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--rose);margin-bottom:22px;
+}
+.footer__list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.footer__list a{
+  text-decoration:none;color:rgba(250,246,243,.78);
+  transition:color .3s var(--ease);
+}
+.footer__list a:hover{color:#fff}
+.footer__bottom{
+  margin-top:clamp(46px,6vw,72px);
+  padding-top:26px;
+  border-top:1px solid var(--line-light);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;
+  font-size:.82rem;font-weight:300;color:rgba(250,246,243,.6);
+}
+.to-top{
+  display:inline-flex;align-items:center;gap:9px;
+  text-decoration:none;color:rgba(250,246,243,.8);
+  font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;
+  transition:color .3s var(--ease);
+}
+.to-top:hover{color:#fff}
+.to-top svg{width:15px;height:15px;transition:transform .35s var(--ease)}
+.to-top:hover svg{transform:translateY(-3px)}
+
+/* ============================================================
+   REVEAL ANIMATIONS
+   ============================================================ */
+.js [data-reveal]{
+  opacity:0;
+  transform:translateY(26px);
+  transition:opacity .95s var(--ease),transform .95s var(--ease);
+}
+.js [data-reveal].is-in{opacity:1;transform:none}
+.js .services li:nth-child(1){transition-delay:0ms}
+.js .services li:nth-child(2){transition-delay:80ms}
+.js .services li:nth-child(3){transition-delay:160ms}
+.js .services li:nth-child(4){transition-delay:240ms}
+.js .services li:nth-child(5){transition-delay:320ms}
+.js .services li:nth-child(6){transition-delay:400ms}
+.js .quotes li:nth-child(1){transition-delay:0ms}
+.js .quotes li:nth-child(2){transition-delay:100ms}
+.js .quotes li:nth-child(3){transition-delay:200ms}
+.js .gallery__col:nth-child(1){transition-delay:0ms}
+.js .gallery__col:nth-child(2){transition-delay:110ms}
+.js .gallery__col:nth-child(3){transition-delay:220ms}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:1080px){
+  .services{grid-template-columns:repeat(2,1fr)}
+  .quotes{grid-template-columns:1fr;max-width:640px;margin-inline:auto}
+}
+
+@media (max-width:979px){
+  html{scroll-padding-top:80px}
+
+  /* --- mobilna navigacija --- */
+  .nav-toggle{display:block}
+  .nav{
+    position:fixed;top:0;right:0;z-index:115;
+    width:min(88vw,370px);
+    height:100vh;height:100dvh;
+    padding:104px 30px 40px;
+    display:flex;flex-direction:column;align-items:stretch;
+    gap:0;
+    background:var(--cream);
+    box-shadow:-30px 0 70px -40px rgba(37,28,34,.75);
+    transform:translateX(103%);
+    transition:transform .5s var(--ease);
+    overflow-y:auto;
+    overscroll-behavior:contain;
+  }
+  .nav.is-open{transform:translateX(0)}
+  .nav__list{flex-direction:column;align-items:stretch;gap:0}
+  .nav__list li{border-bottom:1px solid rgba(37,28,34,.09)}
+  .nav__link{
+    display:block;padding:17px 0;
+    color:var(--ink);font-size:.86rem;letter-spacing:.18em;
+  }
+  .nav__link::after{display:none}
+  .nav__link:hover{color:var(--burgundy)}
+  .nav__cta{
+    margin-top:32px;align-self:flex-start;
+    background:var(--burgundy);color:#fff;
+    padding:15px 30px;
+  }
+
+  /* --- hero --- */
+  .hero{padding-top:118px}
+  .hero__img{top:-18%;height:136%}
+  .hero__trust{margin-top:40px;gap:10px 18px}
+
+  /* --- about --- */
+  .about{grid-template-columns:1fr;gap:56px}
+  .about__frame{top:14px;right:-14px;bottom:-14px;left:14px}
+  .about__media{aspect-ratio:5/4}
+  .about__body{order:-1}
+
+  /* --- gallery --- */
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .gallery__col:nth-child(3){display:contents}
+  .gallery__col:nth-child(2){margin-top:36px}
+  .gallery__col:nth-child(3){margin-top:0}
+
+  /* --- contact --- */
+  .contact{grid-template-columns:1fr;gap:48px}
+
+  /* --- footer --- */
+  .footer__grid{grid-template-columns:1fr 1fr}
+  .footer__brand{grid-column:1 / -1}
+}
+
+@media (max-width:680px){
+  body{font-size:16.5px}
+  .section{padding:72px 0}
+  .services{grid-template-columns:1fr}
+  .service{padding:30px 26px}
+  .services__note{margin-top:26px}
+
+  .gallery{grid-template-columns:1fr;gap:14px}
+  .gallery__col{gap:14px}
+  .gallery__col:nth-child(2),
+  .gallery__col:nth-child(3){margin-top:0}
+  .tile--tall{aspect-ratio:4/5}
+
+  .hero__actions{gap:11px;margin-top:32px}
+  .hero__actions .btn{width:100%}
+  .hero__trust{font-size:.8rem}
+  .hero__trust li + li::before{display:none}
+
+  .panel{padding:30px 24px}
+  .steps li{gap:14px}
+
+  .footer__grid{grid-template-columns:1fr;gap:36px}
+  .footer__bottom{justify-content:flex-start}
+  .lightbox__nav{width:44px;height:44px}
+}
+
+@media (max-width:400px){
+  .brand__name{font-size:1.4rem}
+  .brand__mark{width:34px;height:34px}
+}
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .js [data-reveal]{opacity:1!important;transform:none!important;transition:none!important}
+  *,*::before,*::after{
+    animation-duration:.001ms!important;
+    animation-iteration-count:1!important;
+    transition-duration:.001ms!important;
+  }
+  .hero__img,.hero__inner,.experience__bg{transform:none!important;opacity:1!important}
+  .hero__img{top:0;height:100%}
+  .nav{transition:none}
+}
+
+/* ============================================================
+   PRINT (osnovno)
+   ============================================================ */
+@media print{
+  .site-header,.nav-backdrop,.lightbox,.hero__fade{display:none!important}
+  .hero{min-height:auto;color:#000;background:#fff}
+  .hero__media,.experience__media{display:none}
+  body{background:#fff}
+}
+</style>
+</head>
+<body>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#pocetna" aria-label="Studio Lena — početna strana">
+      <span class="brand__mark" aria-hidden="true">SL</span>
+      <span class="brand__name">Studio <em>Lena</em></span>
+    </a>
+
+    <nav class="nav" id="primary-nav" aria-label="Glavna navigacija" tabindex="-1">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#pocetna">Početna</a></li>
+        <li><a class="nav__link" href="#usluge">Usluge</a></li>
+        <li><a class="nav__link" href="#o-nama">O nama</a></li>
+        <li><a class="nav__link" href="#galerija">Galerija</a></li>
+        <li><a class="nav__link" href="#utisci">Utisci</a></li>
+        <li><a class="nav__link" href="#kontakt">Kontakt</a></li>
+      </ul>
+      <a class="nav__cta" href="#kontakt">Zakažite termin</a>
+    </nav>
+
+    <button class="nav-toggle" id="nav-toggle" type="button"
+            aria-expanded="false" aria-controls="primary-nav" aria-label="Otvorite meni">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+<main>
+
+  <!-- ============================ HERO ============================ -->
+  <section class="hero" id="pocetna">
+    <div class="hero__media" aria-hidden="true">
+      <div class="hero__img" id="hero-img"></div>
+      <div class="hero__scrim"></div>
+    </div>
+    <div class="hero__fade" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero__inner" id="hero-inner">
+        <p class="hero__eyebrow">Salon lepote &bull; Novi Sad</p>
+
+        <h1 class="hero__title">Lepota počinje dobrim osećajem.</h1>
+
+        <p class="hero__lead">
+          Profesionalni tretmani, pažljivo odabrani proizvodi i prostor u kome možete da se opustite.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--cream" href="#kontakt">Zakažite termin</a>
+          <a class="btn btn--ghost-light" href="#usluge">Pogledajte usluge</a>
+        </div>
+
+        <ul class="hero__trust">
+          <li>Individualan pristup</li>
+          <li>Profesionalni proizvodi</li>
+          <li>Prijatan ambijent</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ USLUGE ============================ -->
+  <section class="section section--cream" id="usluge" aria-labelledby="usluge-title">
+    <div class="container">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow">Usluge</p>
+        <h2 class="section-title" id="usluge-title">Usluge posvećene vama.</h2>
+        <p class="section-lead">
+          Svaki tretman počinje razgovorom — tako znamo tačno šta vam odgovara i koliko vremena treba da odvojimo za vas.
+        </p>
+      </header>
+
+      <ul class="services">
+        <li class="service" data-reveal>
+          <span class="service__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="14.5" cy="35.5" r="5"/>
+              <circle cx="28.5" cy="39" r="4.2"/>
+              <path d="M17.8 32.2 38 10.5"/>
+              <path d="M25.4 36.4 10.5 15.5"/>
+              <path d="M21.8 25.6 17.5 21"/>
+            </svg>
+          </span>
+          <span class="service__rule" aria-hidden="true"></span>
+          <h3 class="service__name">Šišanje i stilizovanje</h3>
+          <p class="service__desc">Kroj prilagođen obliku lica, teksturi kose i vašem svakodnevnom ritmu.</p>
+          <p class="service__price">od 1.500 RSD</p>
+        </li>
+
+        <li class="service" data-reveal>
+          <span class="service__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M24 7c6.4 8.4 10.5 13.6 10.5 18.8A10.5 10.5 0 0 1 24 36.3a10.5 10.5 0 0 1-10.5-10.5C13.5 20.6 17.6 15.4 24 7Z"/>
+              <path d="M18.5 25.5c.6 3.4 2.6 5.5 5.6 6.3"/>
+            </svg>
+          </span>
+          <span class="service__rule" aria-hidden="true"></span>
+          <h3 class="service__name">Farbanje i nega kose</h3>
+          <p class="service__desc">Tehnike bojenja i nega koje čuvaju sjaj, ton i zdravlje vlasi.</p>
+          <p class="service__price">od 2.500 RSD</p>
+        </li>
+
+        <li class="service" data-reveal>
+          <span class="service__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="20.5" y="7" width="7" height="10" rx="2"/>
+              <rect x="21.5" y="17" width="5" height="5"/>
+              <rect x="16.5" y="22" width="15" height="19" rx="4.5"/>
+              <path d="M16.5 28.5h15"/>
+            </svg>
+          </span>
+          <span class="service__rule" aria-hidden="true"></span>
+          <h3 class="service__name">Manikir</h3>
+          <p class="service__desc">Uredni nokti, negovana koža ruku i nijansa koja prati vaš stil.</p>
+          <p class="service__price">od 1.200 RSD</p>
+        </li>
+
+        <li class="service" data-reveal>
+          <span class="service__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="24" cy="34.5" rx="14" ry="6"/>
+              <ellipse cx="24" cy="24.5" rx="9.6" ry="4.6"/>
+              <ellipse cx="24" cy="16.5" rx="5.6" ry="3"/>
+            </svg>
+          </span>
+          <span class="service__rule" aria-hidden="true"></span>
+          <h3 class="service__name">Pedikir</h3>
+          <p class="service__desc">Kompletna nega stopala uz relaksirajuću pripremu i nežnu obradu.</p>
+          <p class="service__price">od 1.500 RSD</p>
+        </li>
+
+        <li class="service" data-reveal>
+          <span class="service__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="19" y="8" width="10" height="13" rx="2.4"/>
+              <rect x="16.5" y="21" width="15" height="19" rx="3.4"/>
+              <path d="M16.5 27.5h15"/>
+            </svg>
+          </span>
+          <span class="service__rule" aria-hidden="true"></span>
+          <h3 class="service__name">Profesionalno šminkanje</h3>
+          <p class="service__desc">Od diskretnog dnevnog izgleda do svečanog šminkanja za posebne prilike.</p>
+          <p class="service__price">od 2.500 RSD</p>
+        </li>
+
+        <li class="service" data-reveal>
+          <span class="service__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M37 10c0 13.6-7.6 23.2-20 24.3C15.2 20.6 23 10 37 10Z"/>
+              <path d="M15.5 36.5c4.6-8.1 10.4-13.6 17.5-17"/>
+            </svg>
+          </span>
+          <span class="service__rule" aria-hidden="true"></span>
+          <h3 class="service__name">Tretmani lica</h3>
+          <p class="service__desc">Čišćenje, hidratacija i nega osmišljena prema potrebama vaše kože.</p>
+          <p class="service__price">od 2.000 RSD</p>
+        </li>
+      </ul>
+
+      <p class="services__note">* Cene su informativnog karaktera i mogu se razlikovati u zavisnosti od dužine kose i vrste tretmana.</p>
+    </div>
+  </section>
+
+  <!-- ============================ O NAMA ============================ -->
+  <section class="section section--white" id="o-nama" aria-labelledby="o-nama-title">
+    <div class="container about">
+      <figure class="about__figure" data-reveal>
+        <span class="about__frame" aria-hidden="true"></span>
+        <div class="about__media">
+          <img src="./slike/slika3.jpg"
+               alt="Topao i svetao ambijent salona lepote Studio Lena u Novom Sadu"
+               loading="lazy" decoding="async"
+               onerror="this.style.opacity=0">
+        </div>
+      </figure>
+
+      <div class="about__body" data-reveal>
+        <p class="eyebrow">Studio Lena</p>
+        <h2 class="section-title" id="o-nama-title">Vreme posvećeno vama.</h2>
+        <p class="section-lead">
+          Studio Lena je prostor u kome se profesionalna nega spaja sa opuštenom atmosferom.
+          Svakom klijentu pristupamo individualno, sa pažnjom prema detaljima i željama.
+        </p>
+
+        <ul class="highlights">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9.5 17 4 11.5"/>
+            </svg>
+            Individualan pristup
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9.5 17 4 11.5"/>
+            </svg>
+            Profesionalni proizvodi
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9.5 17 4 11.5"/>
+            </svg>
+            Visoki standardi higijene
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ ISKUSTVO (parallax) ============================ -->
+  <section class="experience" id="iskustvo" aria-labelledby="iskustvo-title">
+    <div class="experience__media" aria-hidden="true">
+      <div class="experience__bg" id="experience-bg"></div>
+    </div>
+
+    <div class="container">
+      <div class="panel" data-reveal>
+        <p class="eyebrow">Iskustvo</p>
+        <h2 class="section-title" id="iskustvo-title">Više od tretmana.</h2>
+        <p class="panel__lead">
+          Od prvog razgovora do poslednjeg detalja, želimo da se osećate prijatno, opušteno i zadovoljno rezultatom.
+        </p>
+
+        <ol class="steps">
+          <li>
+            <span class="steps__num" aria-hidden="true">01</span>
+            <div>
+              <h3>Kratka konsultacija</h3>
+              <p>Slušamo vaše želje i predlažemo ono što će najbolje odgovarati vašoj kosi, koži i stilu.</p>
+            </div>
+          </li>
+          <li>
+            <span class="steps__num" aria-hidden="true">02</span>
+            <div>
+              <h3>Tretman prilagođen vama</h3>
+              <p>Radimo bez žurbe, sa punom pažnjom na detalje i uz proizvode koji prijaju koži i kosi.</p>
+            </div>
+          </li>
+          <li>
+            <span class="steps__num" aria-hidden="true">03</span>
+            <div>
+              <h3>Saveti za negu kod kuće</h3>
+              <p>Odlazite sa jasnim, jednostavnim preporukama kako da rezultat potraje što duže.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ GALERIJA ============================ -->
+  <section class="section section--cream" id="galerija" aria-labelledby="galerija-title">
+    <div class="container">
+      <header class="section-head section-head--center" data-reveal>
+        <p class="eyebrow eyebrow--center">Galerija</p>
+        <h2 class="section-title" id="galerija-title">Trenuci iz Studio Lena.</h2>
+      </header>
+
+      <div class="gallery" id="gallery">
+        <div class="gallery__col" data-reveal>
+          <button class="tile tile--tall" type="button" data-full="./slike/slika1.jpg"
+                  aria-label="Uvećajte fotografiju: tretman nege u Studiu Lena">
+            <img src="./slike/slika1.jpg" alt="Tretman nege u salo­nu Studio Lena"
+                 loading="lazy" decoding="async" onerror="this.style.opacity=0">
+          </button>
+          <button class="tile tile--wide" type="button" data-full="./slike/slika2.jpg"
+                  aria-label="Uvećajte fotografiju: manikir u Studiu Lena">
+            <img src="./slike/slika2.jpg" alt="Detalj manikira u Studiu Lena"
+                 loading="lazy" decoding="async" onerror="this.style.opacity=0">
+          </button>
+        </div>
+
+        <div class="gallery__col" data-reveal>
+          <button class="tile tile--square" type="button" data-full="./slike/slika8.jpg"
+                  aria-label="Uvećajte fotografiju: frizerski tretman">
+            <img src="./slike/slika8.jpg" alt="Frizerski tretman u Studiu Lena"
+                 loading="lazy" decoding="async" onerror="this.style.opacity=0">
+          </button>
+          <button class="tile tile--square" type="button" data-full="./slike/slika4.jpg"
+                  aria-label="Uvećajte fotografiju: ambijent salona">
+            <img src="./slike/slika4.jpg" alt="Unutrašnjost salona lepote Studio Lena"
+                 loading="lazy" decoding="async" onerror="this.style.opacity=0">
+          </button>
+        </div>
+
+        <div class="gallery__col" data-reveal>
+          <button class="tile tile--wide" type="button" data-full="./slike/slika6.jpg"
+                  aria-label="Uvećajte fotografiju: prostor salona">
+            <img src="./slike/slika6.jpg" alt="Prostor salona lepote Studio Lena"
+                 loading="lazy" decoding="async" onerror="this.style.opacity=0">
+          </button>
+          <button class="tile tile--tall" type="button" data-full="./slike/slika5.jpg"
+                  aria-label="Uvećajte fotografiju: nega lica">
+            <img src="./slike/slika5.jpg" alt="Tretman nege lica u Studiu Lena"
+                 loading="lazy" decoding="async" onerror="this.style.opacity=0">
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ UTISCI ============================ -->
+  <section class="section section--white" id="utisci" aria-labelledby="utisci-title">
+    <div class="container">
+      <header class="section-head section-head--center" data-reveal>
+        <p class="eyebrow eyebrow--center">Utisci</p>
+        <h2 class="section-title" id="utisci-title">Utisci naših klijenata.</h2>
+      </header>
+
+      <ul class="quotes">
+        <li class="quote" data-reveal>
+          <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+          <p>Studio u koji se uvek vraćam. Profesionalno, prijatno i bez žurbe.</p>
+          <p class="quote__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <p class="quote__author">Milica J. &mdash; Novi Sad</p>
+        </li>
+        <li class="quote" data-reveal>
+          <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+          <p>Predivan ambijent i još bolja usluga.</p>
+          <p class="quote__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <p class="quote__author">Ana P. &mdash; Petrovaradin</p>
+        </li>
+        <li class="quote" data-reveal>
+          <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+          <p>Prvi put sam dobila tačno ono što sam zamislila.</p>
+          <p class="quote__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <p class="quote__author">Jovana S. &mdash; Novi Sad</p>
+        </li>
+      </ul>
+
+      <p class="demo-note" data-reveal>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M12 8h.01M12 11.5v4.5"/>
+        </svg>
+        <span>Demo prikaz &mdash; recenzije su izmišljene i služe samo kao primer izgleda sajta.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================ KONTAKT ============================ -->
+  <section class="section section--cream" id="kontakt" aria-labelledby="kontakt-title">
+    <div class="container contact">
+      <div class="contact__intro" data-reveal>
+        <p class="eyebrow">Kontakt</p>
+        <h2 class="section-title" id="kontakt-title">Zakažite svoj termin.</h2>
+        <p class="section-lead">
+          Najbrže do termina &mdash; jedan poziv ili poruka i sve je dogovoreno. Tu smo i za sva dodatna pitanja.
+        </p>
+
+        <ul class="contact__details">
+          <li>
+            <span class="contact__label">Salon</span>
+            <span class="contact__value">Studio Lena<br>Bulevar primer 45<br>21000 Novi Sad, Srbija</span>
+          </li>
+          <li>
+            <span class="contact__label">Telefon</span>
+            <span class="contact__value"><a href="tel:+381602345678">+381 60 234 5678</a></span>
+          </li>
+          <li>
+            <span class="contact__label">Email</span>
+            <span class="contact__value"><a href="mailto:studio@example.com">studio@example.com</a></span>
+          </li>
+        </ul>
+
+        <div class="contact__actions">
+          <a class="btn btn--burgundy btn--sm" href="tel:+381602345678">Pozovite</a>
+          <a class="btn btn--ghost-dark btn--sm" href="https://mail.google.com" target="_blank">Pošaljite email</a>
+          <a class="btn btn--ghost-dark btn--sm" href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a class="btn btn--ghost-dark btn--sm"
+             href="https://www.google.com/maps/search/?api=1&amp;query=Studio%20Lena%20Bulevar%20primer%2045%20Novi%20Sad"
+             target="_blank" rel="noopener noreferrer">Kako do nas</a>
+        </div>
+      </div>
+
+      <aside class="hours" data-reveal aria-labelledby="radno-vreme-title">
+        <h3 id="radno-vreme-title">Radno vreme</h3>
+        <p class="hours__sub">Termine zakazujemo telefonom ili porukom.</p>
+        <table class="hours__table">
+          <caption class="visually-hidden">Radno vreme salona Studio Lena</caption>
+          <tbody>
+            <tr><th scope="row">Pon&ndash;Pet</th><td>09:00&ndash;20:00</td></tr>
+            <tr><th scope="row">Sub</th><td>09:00&ndash;16:00</td></tr>
+            <tr><th scope="row">Ned</th><td class="closed">Zatvoreno</td></tr>
+          </tbody>
+        </table>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================ ZAVRŠNI CTA ============================ -->
+  <section class="final-cta" aria-labelledby="cta-title">
+    <div class="container final-cta__inner" data-reveal>
+      <h2 id="cta-title">Odvojite vreme za sebe.</h2>
+      <p>Vaš sledeći termin je samo jedan poziv daleko.</p>
+      <a class="btn btn--cream" href="#kontakt">Zakažite termin</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="#pocetna">
+          <span class="brand__mark" aria-hidden="true">SL</span>
+          <span class="brand__name">Studio <em>Lena</em></span>
+        </a>
+        <p class="footer__tagline">Moderni tretmani lepote u Novom Sadu.</p>
+      </div>
+
+      <nav class="footer__nav" aria-labelledby="footer-nav-title">
+        <h2 class="footer__title" id="footer-nav-title">Navigacija</h2>
+        <ul class="footer__list">
+          <li><a href="#pocetna">Početna</a></li>
+          <li><a href="#usluge">Usluge</a></li>
+          <li><a href="#o-nama">O nama</a></li>
+          <li><a href="#galerija">Galerija</a></li>
+          <li><a href="#utisci">Utisci</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__contact">
+        <h2 class="footer__title">Kontakt</h2>
+        <ul class="footer__list">
+          <li><a href="tel:+381602345678">+381 60 234 5678</a></li>
+          <li><a href="mailto:studio@example.com">studio@example.com</a></li>
+          <li>Bulevar primer 45, Novi Sad</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; 2026 Studio Lena. Sva prava zadržana.</p>
+      <a class="to-top" href="#pocetna">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+        Nazad na vrh
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================ LIGHTBOX ============================ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Uvećani prikaz fotografije" hidden>
+  <button class="lightbox__close" type="button" id="lightbox-close" aria-label="Zatvorite pregled">&times;</button>
+  <button class="lightbox__nav lightbox__nav--prev" type="button" id="lightbox-prev" aria-label="Prethodna fotografija">&#8249;</button>
+  <img class="lightbox__img" id="lightbox-img" src="" alt="">
+  <button class="lightbox__nav lightbox__nav--next" type="button" id="lightbox-next" aria-label="Sledeća fotografija">&#8250;</button>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var doc = document;
+  var root = doc.documentElement;
+  root.classList.add("js");
+
+  var reduceMotion = window.matchMedia &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- Scroll lock (brojač) ---------- */
+  var locks = 0;
+  function lockScroll() {
+    locks++;
+    root.style.overflow = "hidden";
+  }
+  function unlockScroll() {
+    locks = Math.max(0, locks - 1);
+    if (locks === 0) root.style.overflow = "";
+  }
+
+  /* ---------- Elementi ---------- */
+  var header     = doc.getElementById("site-header");
+  var nav        = doc.getElementById("primary-nav");
+  var navToggle  = doc.getElementById("nav-toggle");
+  var backdrop   = doc.getElementById("nav-backdrop");
+  var hero       = doc.getElementById("pocetna");
+  var heroImg    = doc.getElementById("hero-img");
+  var heroInner  = doc.getElementById("hero-inner");
+  var expSec     = doc.getElementById("iskustvo");
+  var expBg      = doc.getElementById("experience-bg");
+
+  var menuOpen = false;
+
+  /* ============================================================
+     MOBILNA NAVIGACIJA
+     ============================================================ */
+  function openMenu() {
+    if (menuOpen) return;
+    menuOpen = true;
+    nav.classList.add("is-open");
+    backdrop.classList.add("is-open");
+    navToggle.classList.add("is-active");
+    navToggle.setAttribute("aria-expanded", "true");
+    navToggle.setAttribute("aria-label", "Zatvorite meni");
+    header.classList.add("is-nav-open");
+    lockScroll();
+    nav.focus({ preventScroll: true });
+  }
+
+  function closeMenu() {
+    if (!menuOpen) return;
+    menuOpen = false;
+    nav.classList.remove("is-open");
+    backdrop.classList.remove("is-open");
+    navToggle.classList.remove("is-active");
+    navToggle.setAttribute("aria-expanded", "false");
+    navToggle.setAttribute("aria-label", "Otvorite meni");
+    header.classList.remove("is-nav-open");
+    unlockScroll();
+  }
+
+  navToggle.addEventListener("click", function () {
+    if (menuOpen) { closeMenu(); } else { openMenu(); }
+  });
+
+  backdrop.addEventListener("click", closeMenu);
+
+  // zatvori meni klikom na bilo koji link unutar navigacije
+  nav.addEventListener("click", function (e) {
+    if (e.target.closest("a")) closeMenu();
+  });
+
+  // zatvori meni pri prelasku na desktop
+  var desktopMQ = window.matchMedia("(min-width: 980px)");
+  function handleDesktop(mq) { if (mq.matches) closeMenu(); }
+  if (desktopMQ.addEventListener) desktopMQ.addEventListener("change", handleDesktop);
+  else if (desktopMQ.addListener) desktopMQ.addListener(handleDesktop);
+
+  /* ============================================================
+     LIGHTBOX GALERIJA
+     ============================================================ */
+  var lightbox = doc.getElementById("lightbox");
+  var lbImg    = doc.getElementById("lightbox-img");
+  var lbClose  = doc.getElementById("lightbox-close");
+  var lbPrev   = doc.getElementById("lightbox-prev");
+  var lbNext   = doc.getElementById("lightbox-next");
+  var tiles    = Array.prototype.slice.call(doc.querySelectorAll(".tile"));
+  var current  = 0;
+  var opener   = null;
+
+  function showImage(index) {
+    if (!tiles.length) return;
+    current = (index + tiles.length) % tiles.length;
+    var tile = tiles[current];
+    var src  = tile.getAttribute("data-full");
+    var img  = tile.querySelector("img");
+    lbImg.src = src;
+    lbImg.alt = img ? img.alt : "";
+  }
+
+  function openLightbox(index, trigger) {
+    opener = trigger || null;
+    showImage(index);
+    lightbox.hidden = false;
+    lockScroll();
+    lbClose.focus({ preventScroll: true });
+  }
+
+  function closeLightbox() {
+    if (lightbox.hidden) return;
+    lightbox.hidden = true;
+    lbImg.removeAttribute("src");
+    unlockScroll();
+    if (opener && typeof opener.focus === "function") {
+      opener.focus({ preventScroll: true });
+    }
+    opener = null;
+  }
+
+  tiles.forEach(function (tile, i) {
+    tile.addEventListener("click", function () {
+      openLightbox(i, tile);
+    });
+  });
+
+  lbClose.addEventListener("click", closeLightbox);
+  lbPrev.addEventListener("click", function (e) { e.stopPropagation(); showImage(current - 1); });
+  lbNext.addEventListener("click", function (e) { e.stopPropagation(); showImage(current + 1); });
+
+  // klik van slike zatvara pregled
+  lightbox.addEventListener("click", function (e) {
+    if (e.target === lightbox) closeLightbox();
+  });
+
+  /* ============================================================
+     TASTATURA
+     ============================================================ */
+  doc.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" || e.key === "Esc") {
+      if (!lightbox.hidden) { closeLightbox(); return; }
+      if (menuOpen) { closeMenu(); return; }
+    }
+    if (lightbox.hidden) return;
+    if (e.key === "ArrowLeft")  { showImage(current - 1); }
+    if (e.key === "ArrowRight") { showImage(current + 1); }
+  });
+
+  /* ============================================================
+     SCROLL: HEADER + PARALLAX
+     ============================================================ */
+  var lastY = -1;
+
+  function render() {
+    var y = window.pageYOffset || root.scrollTop || 0;
+
+    /* --- header stanje --- */
+    if (y > 40) header.classList.add("is-scrolled");
+    else header.classList.remove("is-scrolled");
+
+    if (reduceMotion) { lastY = y; return; }
+
+    /* --- hero parallax --- */
+    if (hero && heroImg && y < window.innerHeight * 1.6) {
+      var h  = hero.offsetHeight || window.innerHeight;
+      var p  = Math.min(y / h, 1.2);
+
+      var shift = Math.min(y * 0.3, h * 0.42);
+      heroImg.style.transform = "translate3d(0," + shift.toFixed(1) + "px,0)";
+      heroImg.style.opacity   = Math.max(0.25, 1 - Math.max(0, (p - 0.5) / 0.7)).toFixed(3);
+
+      if (heroInner) {
+        heroInner.style.transform = "translate3d(0," + (y * -0.07).toFixed(1) + "px,0)";
+        heroInner.style.opacity   = Math.max(0, 1 - Math.max(0, (p - 0.45) / 0.5)).toFixed(3);
+      }
+    }
+
+    /* --- parallax sekcije --- */
+    if (expSec && expBg) {
+      var r = expSec.getBoundingClientRect();
+      var vh = window.innerHeight;
+      if (r.bottom > -120 && r.top < vh + 120) {
+        var offset = (r.top + r.height / 2) - vh / 2;
+        var ty = Math.max(-70, Math.min(70, -offset * 0.12));
+        expBg.style.transform = "translate3d(0," + ty.toFixed(1) + "px,0)";
+      }
+    }
+
+    lastY = y;
+  }
+
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      render();
+      ticking = false;
+    });
+  }
+
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  window.addEventListener("orientationchange", onScroll);
+
+  /* ============================================================
+     REVEAL ON SCROLL
+     ============================================================ */
+  var revealEls = Array.prototype.slice.call(doc.querySelectorAll("[data-reveal]"));
+
+  if (reduceMotion || !("IntersectionObserver" in window)) {
+    revealEls.forEach(function (el) { el.classList.add("is-in"); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: "0px 0px -6% 0px", threshold: 0.12 });
+
+    revealEls.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ============================================================
+     FALLBACK ZA SLIKE — ako slika ne postoji
+     ============================================================ */
+  Array.prototype.slice.call(doc.images).forEach(function (img) {
+    img.addEventListener("error", function () { img.style.opacity = 0; });
+    if (img.complete && img.naturalWidth === 0) img.style.opacity = 0;
+  });
+
+  /* ============================================================
+     START
+     ============================================================ */
+  render();
+  window.addEventListener("load", render);
+})();
+</script>
+</body>
+</html>

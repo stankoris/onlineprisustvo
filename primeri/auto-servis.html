@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto Servis Jović | Servis, dijagnostika i popravka vozila – Beograd</title>
+<meta name="description" content="Auto Servis Jović, Beograd – mali i veliki servis, kompjuterska dijagnostika, zamena ulja i filtera, kočioni sistem, trap i vešanje i priprema vozila za tehnički pregled.">
+<meta name="theme-color" content="#172033">
+<style>
+:root{--navy:#172033;--navy-2:#101827;--blue:#2563eb;--blue-dark:#1d4ed8;--blue-light:#eff4ff;--gray-50:#f6f7f9;--gray-100:#eceef2;--gray-200:#dfe3ea;--gray-500:#64748b;--gray-700:#334155;--white:#fff;--radius:16px;--shadow:0 18px 48px -28px rgba(23,32,51,.38);--font:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;font-family:var(--font);color:var(--navy);background:#fff;line-height:1.65;overflow-x:hidden}
+img{display:block;width:100%;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+ul,ol{margin:0;padding:0}
+h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-.025em}
+p{margin:0}
+[id]{scroll-margin-top:88px}
+:focus-visible{outline:3px solid #60a5fa;outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,calc(100% - 2.5rem));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.9rem 1.35rem;border:1.5px solid transparent;border-radius:10px;font-weight:750;font-size:.98rem;line-height:1.2;cursor:pointer;transition:transform .18s ease,background .18s ease,border-color .18s ease,color .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-primary:hover{background:var(--blue-dark)}
+.btn-light{background:#fff;color:var(--navy);border-color:rgba(255,255,255,.5)}
+.btn-light:hover{background:#f8fafc}
+.btn-outline{background:#fff;color:var(--navy);border-color:var(--gray-200)}
+.btn-outline:hover{color:var(--blue);border-color:var(--blue)}
+.btn-lg{padding:1.05rem 1.6rem}
+
+.site-header{position:fixed;inset:0 0 auto 0;z-index:50;color:#fff;background:transparent;transition:background .25s ease,box-shadow .25s ease,color .25s ease,backdrop-filter .25s ease}
+.site-header.scrolled{background:rgba(255,255,255,.96);color:var(--navy);box-shadow:0 10px 32px -24px rgba(15,23,42,.5);backdrop-filter:blur(10px)}
+.header-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.75rem;font-weight:850;font-size:1.08rem}
+.brand-mark{width:39px;height:39px;display:grid;place-items:center;border-radius:10px;background:var(--blue);color:#fff;font-weight:900;letter-spacing:-.04em}
+.brand strong{color:#60a5fa}
+.site-header.scrolled .brand strong{color:var(--blue)}
+.nav{position:relative}
+.nav-list{list-style:none;display:flex;align-items:center;gap:.3rem}
+.nav-link{display:block;padding:.55rem .8rem;border-radius:8px;font-weight:650;font-size:.95rem}
+.nav-link:hover{background:rgba(255,255,255,.1)}
+.site-header.scrolled .nav-link:hover{color:var(--blue);background:var(--gray-50)}
+.nav-cta{margin-left:.65rem}
+.nav-toggle{display:none;position:relative;width:46px;height:46px;border:1px solid rgba(255,255,255,.35);border-radius:10px;background:rgba(255,255,255,.08);color:inherit;cursor:pointer}
+.site-header.scrolled .nav-toggle{border-color:var(--gray-200);background:#fff}
+.bars,.bars::before,.bars::after{position:absolute;left:50%;width:20px;height:2px;border-radius:2px;background:currentColor;transform:translateX(-50%);transition:transform .2s ease,opacity .2s ease}
+.bars{top:50%}.bars::before,.bars::after{content:""}.bars::before{top:-6px}.bars::after{top:6px}
+.site-header.nav-open .bars{background:transparent}
+.site-header.nav-open .bars::before{transform:translateX(-50%) translateY(6px) rotate(45deg)}
+.site-header.nav-open .bars::after{transform:translateX(-50%) translateY(-6px) rotate(-45deg)}
+
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;color:#fff;background:var(--navy);overflow:hidden}
+.hero-bg{position:absolute;inset:-5%;background:linear-gradient(90deg,rgba(11,18,31,.92) 0%,rgba(11,18,31,.72) 47%,rgba(11,18,31,.34) 100%),linear-gradient(180deg,rgba(11,18,31,.12),rgba(11,18,31,.38)),url("./slike/auto-hero.jpg") center/cover no-repeat;transform:scale(1.03)}
+.hero-content{position:relative;z-index:2;max-width:720px;padding:8.5rem 0 6.5rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.65rem;font-size:.78rem;font-weight:850;text-transform:uppercase;letter-spacing:.16em;color:var(--blue)}
+.hero .eyebrow{color:#93c5fd}
+.eyebrow::before{content:"";width:26px;height:2px;border-radius:2px;background:currentColor}
+.hero h1{margin-top:1rem;font-size:clamp(2.7rem,7.4vw,5.6rem);max-width:12ch}
+.hero-sub{margin-top:1.25rem;max-width:560px;color:#d6ddea;font-size:clamp(1.05rem,1.7vw,1.25rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:2rem}
+.hero-points{list-style:none;display:flex;flex-wrap:wrap;gap:.8rem 1.8rem;margin-top:2.7rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.16)}
+.hero-points li{position:relative;padding-left:1rem;font-weight:650;color:#e7ebf3}
+.hero-points li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:#60a5fa}
+.hero-bottom-note{position:absolute;z-index:2;right:clamp(1.25rem,4vw,4rem);bottom:2rem;padding:.7rem .9rem;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(15,23,42,.45);backdrop-filter:blur(8px);font-size:.82rem;font-weight:700;color:#eef2f7}
+
+.section{padding:clamp(4rem,7vw,6.5rem) 0}
+.section-alt{background:var(--gray-50)}
+.section-head{max-width:680px;margin-bottom:2.7rem}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head.center .eyebrow{justify-content:center}
+.section-head h2{margin-top:.8rem;font-size:clamp(2rem,4vw,3.2rem)}
+.muted{margin-top:1rem;color:var(--gray-700)}
+
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.service-card{background:#fff;border:1px solid var(--gray-200);border-radius:var(--radius);padding:1.6rem;box-shadow:0 8px 28px -24px rgba(15,23,42,.45);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.service-card:hover{transform:translateY(-4px);border-color:#c4d3f2;box-shadow:var(--shadow)}
+.service-no{display:inline-block;margin-bottom:1rem;color:var(--blue);font-size:.78rem;font-weight:900;letter-spacing:.12em}
+.service-card h3{font-size:1.12rem}
+.service-card p{margin-top:.65rem;color:var(--gray-700);font-size:.95rem}
+
+.image-feature{position:relative;min-height:66vh;display:flex;align-items:flex-end;overflow:hidden;color:#fff;background:var(--navy)}
+.image-feature::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.15) 20%,rgba(15,23,42,.84) 100%),url("./slike/auto-radionica.jpg") center/cover no-repeat}
+.image-feature-content{position:relative;z-index:2;width:min(760px,100%);padding:5rem 0}
+.image-feature h2{font-size:clamp(2.2rem,5vw,4.2rem);max-width:13ch}
+.image-feature p{margin-top:1rem;max-width:600px;color:#dbe3ef;font-size:1.08rem}
+
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.about-photo{position:relative;min-height:520px;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:var(--navy)}
+.about-photo img{width:100%;height:100%;min-height:520px;object-fit:cover}
+.photo-badge{position:absolute;left:1.25rem;bottom:1.25rem;padding:.9rem 1rem;border-radius:12px;background:#fff;box-shadow:0 16px 30px -18px rgba(0,0,0,.55)}
+.photo-badge strong{display:block;color:var(--blue);font-size:1.45rem;line-height:1}
+.photo-badge span{display:block;margin-top:.28rem;color:var(--gray-700);font-size:.82rem;font-weight:700}
+.about-copy h2{margin-top:.85rem;font-size:clamp(2rem,4vw,3rem)}
+.about-copy p{margin-top:1rem;color:var(--gray-700)}
+.checklist{list-style:none;display:grid;gap:.8rem;margin-top:1.6rem}
+.checklist li{position:relative;padding-left:1.7rem;font-weight:700}
+.checklist li::before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:900}
+
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.why-item{border-top:3px solid var(--blue);padding:1.3rem 0 0}
+.why-item h3{font-size:1.04rem}
+.why-item p{margin-top:.55rem;color:var(--gray-700);font-size:.94rem}
+
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:step}
+.step{position:relative;padding:1.7rem;border-radius:var(--radius);border:1px solid var(--gray-200);background:#fff}
+.step::before{counter-increment:step;content:"0" counter(step);display:inline-block;margin-bottom:1.1rem;color:var(--blue);font-size:.8rem;font-weight:900;letter-spacing:.14em}
+.step h3{font-size:1.08rem}
+.step p{margin-top:.55rem;color:var(--gray-700);font-size:.94rem}
+
+.photo-strip{background:var(--navy);padding:0}
+.photo-strip-grid{display:grid;grid-template-columns:1.15fr .85fr;min-height:560px}
+.photo-strip-image{min-height:560px;background:linear-gradient(rgba(15,23,42,.08),rgba(15,23,42,.2)),url("./slike/auto-dijagnostika.jpg") center/cover no-repeat}
+.photo-strip-copy{display:flex;align-items:center;padding:clamp(2.5rem,6vw,5rem);color:#fff}
+.photo-strip-copy h2{margin-top:.8rem;font-size:clamp(2rem,4vw,3.2rem)}
+.photo-strip-copy p{margin-top:1rem;color:#cbd5e1;max-width:480px}
+
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.review{border:1px solid var(--gray-200);border-radius:var(--radius);background:#fff;padding:1.6rem}
+.stars{color:#f59e0b;letter-spacing:.1em;font-size:1.05rem}
+.review blockquote{margin:1rem 0 1.2rem;color:var(--gray-700)}
+.review-footer{padding-top:1rem;border-top:1px solid var(--gray-100);font-size:.9rem}
+.review-footer strong{display:block}
+.review-footer small{color:var(--gray-500)}
+.demo-note{margin-bottom:1.3rem;padding:.9rem 1rem;border-radius:10px;border:1px dashed #c7d4f2;background:var(--blue-light);color:var(--gray-700);font-size:.9rem}
+
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:1.5rem;align-items:stretch}
+.info-card{border-radius:var(--radius);border:1px solid var(--gray-200);background:#fff;padding:1.6rem}
+.info-row{padding:1rem 0;border-bottom:1px solid var(--gray-100)}
+.info-row:last-child{border-bottom:0}
+.info-row span{display:block;color:var(--gray-500);font-size:.78rem;font-weight:850;text-transform:uppercase;letter-spacing:.09em}
+.info-row strong,.info-row a{display:block;margin-top:.2rem;font-size:1rem}
+.contact-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.contact-photo{min-height:430px;border-radius:var(--radius);overflow:hidden;background:var(--navy);box-shadow:var(--shadow)}
+.contact-photo img{width:100%;height:100%;min-height:430px;object-fit:cover}
+
+.final-cta{background:var(--navy);color:#fff;text-align:center}
+.final-cta h2{font-size:clamp(2rem,4vw,3.2rem)}
+.final-cta p{margin:1rem auto 0;max-width:600px;color:#cbd5e1}
+.final-cta .btn{margin-top:1.8rem}
+
+.site-footer{background:var(--navy-2);color:#9fabc0;padding-top:3.2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.footer-brand{color:#fff;font-weight:850;font-size:1.08rem}
+.footer-col h3{margin-bottom:.9rem;color:#fff;font-size:.8rem;text-transform:uppercase;letter-spacing:.13em}
+.footer-col ul{list-style:none;display:grid;gap:.55rem}
+.footer-col a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{margin-top:2.3rem;padding:1.2rem 0;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem}
+
+.to-top{position:fixed;right:22px;bottom:22px;z-index:80;width:48px;height:48px;display:grid;place-items:center;border:0;border-radius:50%;background:var(--blue);color:#fff;font-size:1.35rem;font-weight:800;cursor:pointer;box-shadow:0 12px 28px rgba(37,99,235,.28);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s ease,visibility .2s ease,transform .2s ease,background .2s ease}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--blue-dark)}
+
+@media (max-width:980px){
+  .service-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .about-photo{order:-1;min-height:420px}
+  .about-photo img{min-height:420px}
+  .photo-strip-grid{grid-template-columns:1fr}
+  .photo-strip-image{min-height:420px}
+  .reviews{grid-template-columns:1fr}
+}
+
+@media (max-width:899px){
+  .nav-toggle{display:block}
+  .nav-list{display:none;position:fixed;top:0;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:92px 1.25rem 1.35rem;background:#fff;color:var(--navy);box-shadow:0 24px 44px -28px rgba(15,23,42,.5)}
+  .site-header.nav-open .nav-list{display:flex}
+  .nav-link{padding:.85rem .55rem;border-bottom:1px solid var(--gray-100)}
+  .nav-cta{margin:.85rem 0 0}
+  .nav-cta .btn{width:100%}
+  .hero-bottom-note{display:none}
+}
+
+@media (max-width:680px){
+  .container{width:min(100% - 1.5rem,1180px)}
+  .hero-content{padding:7.5rem 0 5rem}
+  .hero h1{font-size:clamp(2.4rem,12vw,4rem)}
+  .hero-actions .btn{width:100%}
+  .service-grid,.why-grid,.steps{grid-template-columns:1fr}
+  .about-photo,.about-photo img{min-height:340px}
+  .contact-photo,.contact-photo img{min-height:330px}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{right:16px;bottom:16px;width:44px;height:44px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#pocetna" aria-label="Auto Servis Jović — početna">
+      <span class="brand-mark" aria-hidden="true">AJ</span>
+      <span>Auto Servis <strong>Jović</strong></span>
+    </a>
+
+    <nav class="nav" aria-label="Glavna navigacija">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="sr-only">Otvori meni</span>
+        <span class="bars" aria-hidden="true"></span>
+      </button>
+
+      <ul class="nav-list" id="nav-menu">
+        <li><a class="nav-link" href="#pocetna">Početna</a></li>
+        <li><a class="nav-link" href="#usluge">Usluge</a></li>
+        <li><a class="nav-link" href="#o-nama">O nama</a></li>
+        <li><a class="nav-link" href="#zasto-mi">Zašto mi</a></li>
+        <li><a class="nav-link" href="#kontakt">Kontakt</a></li>
+        <li class="nav-cta"><a class="btn btn-primary" href="#kontakt">Pozovite nas</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="pocetna">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-content">
+      <p class="eyebrow">Auto servis · Beograd</p>
+      <h1>Pouzdan servis za vaš automobil.</h1>
+      <p class="hero-sub">Redovan servis, dijagnostika i popravke vozila na jednom mestu. Jasna procena, kvalitetan rad i poštovanje dogovora.</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="#kontakt">Zakažite servis</a>
+        <a class="btn btn-light btn-lg" href="#usluge">Pogledajte usluge</a>
+      </div>
+
+      <ul class="hero-points">
+        <li>10+ godina iskustva</li>
+        <li>Brza dijagnostika</li>
+        <li>Vozila svih marki</li>
+      </ul>
+    </div>
+  </div>
+  <span class="hero-bottom-note">Demo sajt · izmišljeni biznis</span>
+</section>
+
+<section class="section" id="usluge">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Usluge</p>
+      <h2>Sve što vašem vozilu treba, na jednom mestu.</h2>
+      <p class="muted">Od redovnog održavanja i dijagnostike do popravki kočionog sistema, trapa i pripreme za tehnički pregled.</p>
+    </div>
+
+    <div class="service-grid">
+      <article class="service-card"><span class="service-no">01</span><h3>Mali i veliki servis</h3><p>Redovno održavanje prema preporuci proizvođača, uz pregled ključnih sistema vozila.</p></article>
+      <article class="service-card"><span class="service-no">02</span><h3>Kompjuterska dijagnostika</h3><p>Očitavanje grešaka i precizno utvrđivanje uzroka problema, bez nagađanja.</p></article>
+      <article class="service-card"><span class="service-no">03</span><h3>Zamena ulja i filtera</h3><p>Zamena motornog ulja i filtera uz proveru nivoa i stanja ostalih tečnosti.</p></article>
+      <article class="service-card"><span class="service-no">04</span><h3>Kočioni sistem</h3><p>Pregled i zamena diskova, pločica, doboša i kočione tečnosti.</p></article>
+      <article class="service-card"><span class="service-no">05</span><h3>Trap i vešanje</h3><p>Dijagnostika trapa, amortizera, spona, čaura i stabilnosti vozila.</p></article>
+      <article class="service-card"><span class="service-no">06</span><h3>Priprema za tehnički pregled</h3><p>Kontrola najvažnijih elemenata pre odlaska na tehnički pregled.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="image-feature" aria-label="Radionica Auto Servisa Jović">
+  <div class="container">
+    <div class="image-feature-content">
+      <p class="eyebrow" style="color:#93c5fd">Radionica</p>
+      <h2>Vaš automobil je u sigurnim rukama.</h2>
+      <p>Profesionalna oprema, jasna komunikacija i rad koji počinje tek kada znate šta se radi i koliko košta.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="o-nama">
+  <div class="container about-grid">
+    <div class="about-photo">
+      <img src="./slike/auto-servis.jpg" alt="Majstor u radionici tokom rada na automobilu" loading="lazy" onerror="this.style.visibility='hidden'">
+      <div class="photo-badge"><strong>10+</strong><span>godina iskustva</span></div>
+    </div>
+
+    <div class="about-copy">
+      <p class="eyebrow">O nama</p>
+      <h2>Lokalni servis koji gradi poverenje.</h2>
+      <p>Auto Servis Jović je lokalni servis iz Beograda koji već više od deset godina održava i popravlja vozila svih marki.</p>
+      <p>Naš pristup je jednostavan: prvo utvrdimo tačan uzrok problema, zatim objasnimo šta je potrebno uraditi i koliko to košta — i tek onda počinjemo sa radom.</p>
+
+      <ul class="checklist">
+        <li>Jasna procena troškova pre početka radova</li>
+        <li>Provereni i kvalitetni delovi</li>
+        <li>Poštovanje dogovorenih rokova</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="zasto-mi">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow">Zašto nas biraju</p>
+      <h2>Četiri stvari koje pravimo jednostavnim.</h2>
+    </div>
+
+    <div class="why-grid">
+      <article class="why-item"><h3>Jasna procena</h3><p>Pre početka radova znate šta se radi i koliko košta.</p></article>
+      <article class="why-item"><h3>Kvalitetni delovi</h3><p>Koristimo proverene proizvođače i dogovaramo opcije sa klijentom.</p></article>
+      <article class="why-item"><h3>Iskusni majstori</h3><p>Dugogodišnje iskustvo sa benzinskim i dizel vozilima različitih marki.</p></article>
+      <article class="why-item"><h3>Dogovoreni rokovi</h3><p>Vozilo preuzimate kada je dogovoreno — bez nepotrebnog čekanja.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow">Kako radimo</p>
+      <h2>Tri koraka do servisiranog vozila.</h2>
+    </div>
+
+    <ol class="steps">
+      <li class="step"><h3>Dovezete automobil</h3><p>Zakažete termin telefonom ili navratite do servisa.</p></li>
+      <li class="step"><h3>Radimo dijagnostiku</h3><p>Pregledamo vozilo i utvrđujemo šta je zaista potrebno uraditi.</p></li>
+      <li class="step"><h3>Dobijate procenu i popravku</h3><p>Objasnimo problem, dogovorimo trošak i tek tada počinjemo sa radom.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="photo-strip">
+  <div class="photo-strip-grid">
+    <div class="photo-strip-image" aria-hidden="true"></div>
+    <div class="photo-strip-copy">
+      <div>
+        <p class="eyebrow" style="color:#93c5fd">Dijagnostika</p>
+        <h2>Manje nagađanja. Više tačnih odgovora.</h2>
+        <p>Savremena dijagnostika pomaže da se problem pronađe pre nego što se zamene delovi koji možda uopšte nisu uzrok kvara.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="recenzije">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow">Utisci klijenata</p>
+      <h2>Šta kažu vozači koji su nas posetili.</h2>
+    </div>
+
+    <p class="demo-note"><strong>Demo sadržaj:</strong> prikazane recenzije su izmišljeni primeri i ne predstavljaju stvarne Google recenzije.</p>
+
+    <div class="reviews">
+      <article class="review"><div class="stars" aria-label="Ocena 5 od 5">★★★★★</div><blockquote>„Doveo sam auto zbog čudnog zvuka pri kočenju. Brzo su pronašli problem i objasnili mi cenu pre početka rada.“</blockquote><div class="review-footer"><strong>Marko P.</strong><small>Demo recenzija</small></div></article>
+      <article class="review"><div class="stars" aria-label="Ocena 5 od 5">★★★★★</div><blockquote>„Redovno održavam službeni auto kod njih. Uvek dobijem jasnu procenu i nikada nisu probili dogovoreni rok.“</blockquote><div class="review-footer"><strong>Jelena S.</strong><small>Demo recenzija</small></div></article>
+      <article class="review"><div class="stars" aria-label="Ocena 5 od 5">★★★★★</div><blockquote>„Pripremili su mi vozilo za tehnički pregled i uradili mali servis. Ljubazni, pedantni i korektni.“</blockquote><div class="review-footer"><strong>Nikola T.</strong><small>Demo recenzija</small></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="kontakt">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Kontakt</p>
+      <h2>Zakažite servis ili nas pozovite.</h2>
+      <p class="muted">Ako niste sigurni šta vašem vozilu treba, pozovite — kratak razgovor često reši dilemu.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="info-card">
+        <div class="info-row"><span>Adresa</span><strong>Auto Servis Jović</strong><strong>Bulevar primer 125, Beograd</strong></div>
+        <div class="info-row"><span>Telefon</span><a href="tel:+381601234567">+381 60 123 4567</a></div>
+        <div class="info-row"><span>Email</span><a href="mailto:servis@example.com">servis@example.com</a></div>
+        <div class="info-row"><span>Radno vreme</span><strong>Pon–Pet 08:00–18:00</strong><strong>Sub 09:00–14:00</strong></div>
+
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="#kontakt">Pozovite nas</a>
+          <a class="btn btn-outline" href="https://mail.google.com/mail" target="_blank">Pošaljite email</a>
+          <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Bulevar%20primer%20125%2C%20Beograd" target="_blank" rel="noopener">Kako do nas</a>
+        </div>
+      </div>
+
+      <div class="contact-photo">
+        <img src="./slike/auto-kontakt.jpg" alt="Auto servis i radionica" loading="lazy" onerror="this.style.visibility='hidden'">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section final-cta">
+  <div class="container">
+    <h2>Vreme je za servis?</h2>
+    <p>Pozovite nas i zakažite termin. Jasna procena, kvalitetan rad i dogovoreni rokovi.</p>
+    <a class="btn btn-primary btn-lg" href="#kontakt">Pozovite Auto Servis Jović</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Auto Servis Jović</p>
+        <p style="margin-top:.7rem;max-width:34ch">Servis, dijagnostika i popravke vozila svih marki u Beogradu.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Kontakt</h3>
+        <ul>
+          <li><a href="tel:+381601234567">+381 60 123 4567</a></li>
+          <li><a href="mailto:servis@example.com">servis@example.com</a></li>
+          <li>Bulevar primer 125, Beograd</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Brzi linkovi</h3>
+        <ul>
+          <li><a href="#pocetna">Početna</a></li>
+          <li><a href="#usluge">Usluge</a></li>
+          <li><a href="#o-nama">O nama</a></li>
+          <li><a href="#zasto-mi">Zašto mi</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Auto Servis Jović. Sva prava zadržana.</span>
+      <a href="#pocetna">Nazad na vrh ↑</a>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="Nazad na vrh">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  var header=document.getElementById('site-header');
+  var toggle=header.querySelector('.nav-toggle');
+  var menu=document.getElementById('nav-menu');
+  var toTop=document.getElementById('to-top');
+  var reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  function setMenu(open){
+    header.classList.toggle('nav-open',open);
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    var label=toggle.querySelector('.sr-only');
+    if(label){label.textContent=open?'Zatvori meni':'Otvori meni'}
+  }
+
+  toggle.addEventListener('click',function(e){
+    e.stopPropagation();
+    setMenu(!header.classList.contains('nav-open'));
+  });
+
+  Array.prototype.forEach.call(menu.querySelectorAll('a'),function(link){
+    link.addEventListener('click',function(){setMenu(false)});
+  });
+
+  document.addEventListener('click',function(e){
+    if(header.classList.contains('nav-open')&&!menu.contains(e.target)&&!toggle.contains(e.target)){setMenu(false)}
+  });
+
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&header.classList.contains('nav-open')){setMenu(false);toggle.focus()}
+  });
+
+  window.addEventListener('resize',function(){
+    if(window.innerWidth>=900){setMenu(false)}
+  });
+
+  function updateUI(){
+    var y=window.scrollY||window.pageYOffset;
+    header.classList.toggle('scrolled',y>40);
+    toTop.classList.toggle('show',y>500);
+  }
+
+  window.addEventListener('scroll',updateUI,{passive:true});
+  updateUI();
+
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:reduceMotion.matches?'auto':'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"AutoRepair",
+  "name":"Auto Servis Jović",
+  "description":"Auto servis u Beogradu: mali i veliki servis, kompjuterska dijagnostika, zamena ulja i filtera, kočioni sistem, trap i vešanje, priprema vozila za tehnički pregled.",
+  "telephone":"+381601234567",
+  "email":"servis@example.com",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Bulevar primer 125",
+    "addressLocality":"Beograd",
+    "addressCountry":"RS"
+  }
+}
+</script>
+</body>
+</html>
