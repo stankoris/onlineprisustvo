@@ -462,7 +462,7 @@ h3 {
 
     transform 0.2s ease,
 
-*background* 0.2s ease,
+    background 0.2s ease,
 
     border-color 0.2s ease,
 
@@ -2845,7 +2845,7 @@ div > span.short {
 
   transition:
 
-*background* 0.25s ease,
+    background 0.25s ease,
 
     color 0.25s ease;
 
@@ -4924,7 +4924,7 @@ input[type="color"] {
 
     transform 0.25s ease,
 
-*background* 0.2s ease;
+    background 0.2s ease;
 
 }
 
